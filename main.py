@@ -1,4 +1,4 @@
-"""Birthday excuse entry, first draft after team review.
+"""Birthday excuse entry, revised after team review.
 
 Nemotron warned against the plain sorry-and-late-gift line and
 Gemini's time-spiral cult felt borrowed, so the excuse became a
